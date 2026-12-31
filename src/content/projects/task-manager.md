@@ -9,7 +9,7 @@ order: 11
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/taskManager-OOP'
-demo: 'https://grimsyntaxcloud.github.io/taskManager-OOP/'
+demo: 'https://andresmacias-dev.github.io/taskManager-OOP/'
 image: 'images/projects/task-manager-home.webp'
 imageAlt: 'Object-Oriented Task Manager with a coral note-entry card and a paper filing folder containing numbered task cards.'
 imageFit: 'contain'

@@ -9,7 +9,7 @@ order: 4
 status: 'Live'
 visual: 'code'
 repository: 'https://github.com/GrimSyntaxCloud/loan-app'
-demo: 'https://grimsyntaxcloud.github.io/loan-app/'
+demo: 'https://andresmacias-dev.github.io/loan-app/'
 image: 'images/projects/loan-calculator-home.webp'
 imageAlt: 'Loan Calculator with a white parameter rail and navy payment summary showing a glacier-blue balance curve.'
 imageFit: 'contain'

@@ -9,7 +9,7 @@ order: 18
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/angular-showcase'
-demo: 'https://grimsyntaxcloud.github.io/angular-showcase/grade-lab/'
+demo: 'https://andresmacias-dev.github.io/angular-showcase/grade-lab/'
 image: 'images/projects/grade-lab-home.webp'
 imageAlt: 'Grade Lab with a forest-green navigation rail, a sage GPA dial, orange accents and a course ledger.'
 imageFit: 'contain'

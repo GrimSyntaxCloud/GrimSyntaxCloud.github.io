@@ -9,7 +9,7 @@ order: 5
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/loc8r'
-demo: 'https://grimsyntaxcloud.github.io/loc8r/'
+demo: 'https://andresmacias-dev.github.io/loc8r/'
 image: 'images/projects/loc8r-home.webp'
 imageAlt: 'Loc8r map-first directory with a mineral-blue illustrated neighborhood, lime marker and indexed place panel.'
 imageFit: 'contain'

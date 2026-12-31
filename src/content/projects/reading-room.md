@@ -9,7 +9,7 @@ order: 17
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/angular-showcase'
-demo: 'https://grimsyntaxcloud.github.io/angular-showcase/reading-room/'
+demo: 'https://andresmacias-dev.github.io/angular-showcase/reading-room/'
 image: 'images/projects/reading-room-home.webp'
 imageAlt: 'The Reading Room with an ink-blue library index, parchment reading desk and dimensional illustrated books.'
 imageFit: 'contain'

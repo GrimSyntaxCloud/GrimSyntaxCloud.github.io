@@ -8,7 +8,7 @@ year: 2026
 order: 27
 status: 'Live'
 repository: 'https://github.com/GrimSyntaxCloud/fold-and-fork'
-demo: 'https://grimsyntaxcloud.github.io/fold-and-fork/'
+demo: 'https://andresmacias-dev.github.io/fold-and-fork/'
 visual: 'web'
 image: 'images/projects/fold-and-fork-home.webp'
 imageAlt: 'A cream, forest-green and peach restaurant page with folded posters and a sculpted taco.'

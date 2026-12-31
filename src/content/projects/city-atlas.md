@@ -9,7 +9,7 @@ order: 20
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/city-atlas'
-demo: 'https://grimsyntaxcloud.github.io/city-atlas/'
+demo: 'https://andresmacias-dev.github.io/city-atlas/'
 image: 'images/projects/city-atlas-home.webp'
 imageAlt: 'City Atlas with a midnight-blue map workspace, cyan markers, chartreuse selection and a city directory rail.'
 imageFit: 'contain'

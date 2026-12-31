@@ -9,7 +9,7 @@ order: 19
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/angular-showcase'
-demo: 'https://grimsyntaxcloud.github.io/angular-showcase/opus/'
+demo: 'https://andresmacias-dev.github.io/angular-showcase/opus/'
 image: 'images/projects/opus-home.webp'
 imageAlt: 'Opus with a black-cherry stage, oversized ivory masthead, chartreuse accents and numbered composer program listings.'
 imageFit: 'contain'

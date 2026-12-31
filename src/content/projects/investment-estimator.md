@@ -9,7 +9,7 @@ order: 10
 status: 'Live'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/investment-estimator'
-demo: 'https://grimsyntaxcloud.github.io/investment-estimator/'
+demo: 'https://andresmacias-dev.github.io/investment-estimator/'
 image: 'images/projects/investment-estimator-home.webp'
 imageAlt: 'Investment Estimator with a burgundy graph workspace, cyan compound-growth curve and rose parameter dock.'
 imageFit: 'contain'
