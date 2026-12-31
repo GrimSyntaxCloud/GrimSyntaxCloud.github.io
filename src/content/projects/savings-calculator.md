@@ -9,7 +9,7 @@ order: 9
 status: 'Live'
 visual: 'code'
 repository: 'https://github.com/GrimSyntaxCloud/savings-calculator-app'
-demo: 'https://grimsyntaxcloud.github.io/savings-calculator-app/'
+demo: 'https://andresmacias-dev.github.io/savings-calculator-app/'
 image: 'images/projects/savings-calculator-home.webp'
 imageAlt: 'Savings Calculator with three horizontal input cards, green-and-yellow growth rings and a future-balance summary.'
 imageFit: 'contain'
